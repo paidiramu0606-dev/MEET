@@ -1,0 +1,3 @@
+Manager: Ravi, login page status?
+Ravi: The login page is still pending. I need time until Wednesday.
+Priya: I have completed the testing plan.
