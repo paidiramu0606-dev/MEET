@@ -1,7 +1,7 @@
 import hashlib, hmac, os, secrets, sqlite3
 from datetime import date
 
-DB = os.getenv("DB_PATH", "app.db")
+DB = os.getenv("DB_PATH") or ("/tmp/app.db" if os.getenv("VERCEL") else "app.db")
 
 def run(sql, args=()):
     con = sqlite3.connect(DB)
