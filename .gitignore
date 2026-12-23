@@ -1,4 +1,6 @@
 .env
+.streamlit/secrets.toml
 app.db
 __pycache__/
 .venv/
+

@@ -14,7 +14,7 @@ def proof(quote, transcript):
 def send_reminders():
     sender, pw = os.getenv("SMTP_EMAIL"), os.getenv("SMTP_APP_PASSWORD")
     if not (sender and pw):
-        return st.error("Add SMTP_EMAIL and SMTP_APP_PASSWORD to .env.")
+        return st.error("Set SMTP_EMAIL and SMTP_APP_PASSWORD in .env or deployment secrets.")
     sent = 0
     with smtplib.SMTP_SSL("smtp.gmail.com", 465, timeout=20) as server:
         server.login(sender, pw)
